@@ -1,3 +1,5 @@
+"""Entry for 'Wi-Fi Dies, One Sentence: The Funny Backup Plan' (make.fun)."""
+
 import os
 
 TEXT = 'When the Wi-Fi dies, I restart the router, then stand in front of the fridge like it might load something better.'
